@@ -21,7 +21,7 @@ Hello, nice to see you here. I am **Safia Baloch**, currently Lecturer in Data S
 | **Publications** | Papers and preprints (arXiv, IEEE, conferences) |
 | **Projects** | Project gallery with images, descriptions, tech tags and links to code |
 | **Hobbies** | Nature and travel photography, art and craft |
-
+<!-- This is a comment and will not appear on the page 
 ## Tech Stack
 
 - HTML5, CSS3 and JavaScript
@@ -30,7 +30,7 @@ Hello, nice to see you here. I am **Safia Baloch**, currently Lecturer in Data S
 
 ## Repository Structure
 
-```
+```bash
 safiabaloch/
 ├── index.html      # Main page (all sections)
 ├── css/            # Stylesheets
@@ -41,7 +41,7 @@ safiabaloch/
 
 ## Run Locally
 
-```bash
+```
 git clone https://github.com/baloch838/safiabaloch.git
 cd safiabaloch
 
@@ -68,3 +68,4 @@ python3 -m http.server 8000
 
 Content (text, photos, publications) © Safia Baloch. Please ask before reusing it. The page template and third-party libraries remain under their respective licenses.
 ```
+-->
