@@ -49,7 +49,7 @@ cd safiabaloch
 # Option 2: serve it locally
 python3 -m http.server 8000
 # then visit http://localhost:8000
-```
+
 
 ## Updating the Site
 
@@ -67,3 +67,4 @@ python3 -m http.server 8000
 ## License
 
 Content (text, photos, publications) © Safia Baloch. Please ask before reusing it. The page template and third-party libraries remain under their respective licenses.
+```
