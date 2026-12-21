@@ -2,7 +2,7 @@
 
 Live site: **https://baloch838.github.io/safiabaloch/**
 
-Personal portfolio of **Safia Baloch**, Lecturer in Data Science at GIK Institute (GIKI), Pakistan. The site brings together her research, teaching, publications and projects in one place.
+Hello, nice to see you here. I am **Safia Baloch**, currently Lecturer in Data Science at GIK Institute (GIKI), Pakistan. The site brings together my research, teaching, publications and projects in one place.
 
 ## Research Interests
 
@@ -21,18 +21,6 @@ Personal portfolio of **Safia Baloch**, Lecturer in Data Science at GIK Institut
 | **Publications** | Papers and preprints (arXiv, IEEE, conferences) |
 | **Projects** | Project gallery with images, descriptions, tech tags and links to code |
 | **Hobbies** | Nature and travel photography, art and craft |
-
-## Featured Projects
-
-| Project | Description | Code |
-|---|---|---|
-| **Health Atlas** | AI-driven prescription digitization, drug mapping and interaction checking | [Repo](https://github.com/baloch838/medical-prescription-digitization) |
-| **Stocks in Sight** | Pakistan Stock Exchange analytics with AI insights, sentiment analysis and paper trading | [Repo](https://github.com/baloch838/PSX-Stock-Insight) |
-| **GraphReddit** | Reddit network analysis with Neo4j, PageRank and community detection | [Repo](https://github.com/baloch838/GraphReddit_bda) |
-| **QuizBolt** | RAG-based learning platform that turns documents into quizzes and flashcards, on AWS | [Repo](https://github.com/baloch838/QuizBolt) |
-| **Rational Retrieval Acts** | Improved sparse retrieval models using rational pragmatic reasoning | [Repo](https://github.com/baloch838/IR_models_Projects) |
-
-The gallery also includes IntelliDentX, lossless vector database compression, tuberculosis classification, virtual therapy and automatic resume screening.
 
 ## Tech Stack
 
